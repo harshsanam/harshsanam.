@@ -19,7 +19,7 @@ CONNECT WITH ME
 
 - Website: https://harshsanam.github.io/
 - Instagram: https://www.instagram.com/whoisharsh.sanam/
-- YouTube:  @Cybersecuritywithharsh 
+- YouTube:  https://youtube.com/@cybersecuritywithharsh?si=W5uE3I6H6DXOwmFI
 - LinkedIn: https://www.linkedin.com/in/harsh-sanam-baa8a0385/
 - X: https://x.com/harsh27457
 - Quora: https://www.quora.com/profile/Harsh-Sanam-2
